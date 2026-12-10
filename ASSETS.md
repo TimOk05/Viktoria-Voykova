@@ -1,0 +1,6 @@
+# Источники и права
+
+- [Instagram Виктории](https://www.instagram.com/viktoriavoykovahmua/) и два скриншота Tim. Профиль подтверждает Bournemouth, выезд по Великобритании и за её пределы, направления Bridal, Beauty и Editorial. Из профиля взяты ориентиры по композиции и знак V/V. Авторские фотографии из скриншотов не использованы в публичных файлах.
+- [Studio 89](https://linktr.ee/studio89bournemouth) связывает запись на hair styling и makeup с профилем Виктории. [Галерея Chloë Caldwell](https://chloecaldwell.co.uk/winchester-wedding-photographer/) указывает Викторию как автора свадебной укладки в Lainston House. На сайте стоят ссылки на источники.
+- Шесть WebP созданы для концепта с помощью ImageGen и вырезаны из одной контактной таблицы. На странице они помечены как иллюстрации концепта. Fraunces и Manrope локальны, условия SIL OFL в папке assets.
+- Для графики открыт [Double Image Hover Effects](https://tympanus.net/Development/DoubleImageHoverEffects/) и проверен [репозиторий MIT](https://github.com/codrops/DoubleImageHoverEffects). Идея наложения двух слоёв с движущейся маской адаптирована в собственной реализации. Две фотографии образуют диагональный разворот, Web Animations раскрывает следующую пару и двигает полосу студийного света. Основа остаётся видимой. Код, изображения и зависимости эталона не переносились.
